@@ -45,7 +45,3 @@ sin_saltos = remove_newlines(texto, replace_with=' ', collapse_spaces=True)
 print(sin_saltos[:300])
 ```
 
-Si quieres, puedo:
-- Añadir un `requirements.txt` y un ejemplo más detallado.
-- Ajustar la función `remove_newlines` para preservar dobles saltos de párrafo.
-- Crear tests unitarios para las funciones de `app/parsing.py`.
